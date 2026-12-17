@@ -1,0 +1,98 @@
+﻿#include "ResourceIds.hpp"
+
+'STR#' ID_ADDON_INFO "Add-on Name and Description" {
+/* [  1] */		"Facade Optimizer"
+/* [  2] */		"Розкладка й оптимізація розкрою панелей вентильованого фасаду (Archimatika)"
+}
+
+'STR#' ID_ADDON_MENU "Strings for the Menu" {
+/* [  1] */		"Facade Optimizer... ^E3 ^ES ^EE ^EI ^ED ^ET ^10001"
+}
+
+'GDLG' ID_ADDON_DLG Modal | grow   20   20  820  706  "Facade Optimizer" {
+/* [  1] */ Button			710  672  100  26	LargePlain  "Створити панелі"
+/* [  2] */ Button			600  672  100  26	LargePlain  "Закрити"
+/* [  3] */ LeftText		 10    8  800  18	LargePlain  vCenter  "Грані виділених елементів (виділено ті, що назовні — підтвердьте вибір):"
+/* [  4] */ MultiSelList	 10   28  800 140	LargePlain  PartialItems  20 HasHeader  20
+/* [  5] */ LeftText		 10  178   70  22	LargePlain  vCenter  "Каталог:"
+/* [  6] */ TextEdit		 80  178  590  22	LargePlain  1024
+/* [  7] */ Button			680  176  130  26	LargePlain  "Завантажити"
+/* [  8] */ LeftText		 10  210  400  18	LargePlain  vCenter  "Формати (1–3 однієї серії, Ctrl+клік):"
+/* [  9] */ MultiSelList	 10  230  410 150	LargePlain  PartialItems  20 HasHeader  20
+/* [ 10] */ LeftText		 10  390   90  22	LargePlain  vCenter  "Орієнтація:"
+/* [ 11] */ PopupControl	100  390  320  22	160  3
+/* [ 12] */ LeftText		 10  418   90  22	LargePlain  vCenter  "Ціль:"
+/* [ 13] */ PopupControl	100  418  320  22	160  3
+/* [ 14] */ LeftText		440  210  280  22	LargePlain  vCenter  "Шов вертикальний, мм"
+/* [ 15] */ RealEdit		730  210   80  22	LargePlain  "0"  "100"
+/* [ 16] */ LeftText		440  236  280  22	LargePlain  vCenter  "Шов горизонтальний, мм"
+/* [ 17] */ RealEdit		730  236   80  22	LargePlain  "0"  "100"
+/* [ 18] */ LeftText		440  262  280  22	LargePlain  vCenter  "Пропил, мм"
+/* [ 19] */ RealEdit		730  262   80  22	LargePlain  "0"  "20"
+/* [ 20] */ LeftText		440  288  280  22	LargePlain  vCenter  "Торцювання краю плити, мм"
+/* [ 21] */ RealEdit		730  288   80  22	LargePlain  "0"  "50"
+/* [ 22] */ LeftText		440  314  280  22	LargePlain  vCenter  "Мін. розмір деталі, мм"
+/* [ 23] */ RealEdit		730  314   80  22	LargePlain  "0"  "3000"
+/* [ 24] */ LeftText		440  340  280  22	LargePlain  vCenter  "Мін. придатний залишок, мм"
+/* [ 25] */ RealEdit		730  340   80  22	LargePlain  "0"  "3000"
+/* [ 26] */ LeftText		440  366  280  22	LargePlain  vCenter  "Винос облицювання від стіни, мм"
+/* [ 27] */ RealEdit		730  366   80  22	LargePlain  "0"  "1000"
+/* [ 28] */ LeftText		440  392  280  22	LargePlain  vCenter  "Товщина плити, якщо невідома, мм"
+/* [ 29] */ RealEdit		730  392   80  22	LargePlain  "1"  "100"
+/* [ 30] */ LeftText		440  418  280  22	LargePlain  vCenter  "Ліміт часу розрахунку, с"
+/* [ 31] */ RealEdit		730  418   80  22	LargePlain  "1"  "600"
+/* [ 32] */ CheckBox		440  448  370  20	LargePlain  "Спільний пул розкрою для всіх граней"
+/* [ 33] */ CheckBox		 10  448  410  20	LargePlain  "Дозволити Г-подібні (непрямокутні) деталі"
+/* [ 34] */ CheckBox		 10  470  410  20	LargePlain  "Дозволити деталі, менші за мінімальний розмір"
+/* [ 35] */ CheckBox		440  470  370  20	LargePlain  "Горизонтальні шви на рівнях поверхів"
+/* [ 36] */ Button			 10  498  200  26	LargePlain  "Розрахувати варіанти"
+/* [ 37] */ SingleSelList	 10  530  800  100	LargePlain  PartialItems  20 HasHeader  20
+/* [ 38] */ LeftText		 10  634  800  32	SmallPlain  ""
+/* [ 39] */ Button			220  498  160  26	LargePlain  "Зберегти звіти"
+/* [ 40] */ Separator		 10  668  580   2
+/* [ 41] */ CheckBox		400  502  410  20	LargePlain  "Замінити раніше створені панелі цих граней"
+}
+
+'DLGH' ID_ADDON_DLG DLG_FacadeOptimizer {
+1	""		Button_0
+2	""		Button_1
+3	""		LeftText_0
+4	""		MultiSelListBox_0
+5	""		LeftText_1
+6	""		TextEdit_0
+7	""		Button_2
+8	""		LeftText_2
+9	""		MultiSelListBox_1
+10	""		LeftText_3
+11	""		PopupControl_0
+12	""		LeftText_4
+13	""		PopupControl_1
+14	""		LeftText_5
+15	""		RealEdit_0
+16	""		LeftText_6
+17	""		RealEdit_1
+18	""		LeftText_7
+19	""		RealEdit_2
+20	""		LeftText_8
+21	""		RealEdit_3
+22	""		LeftText_9
+23	""		RealEdit_4
+24	""		LeftText_10
+25	""		RealEdit_5
+26	""		LeftText_11
+27	""		RealEdit_6
+28	""		LeftText_12
+29	""		RealEdit_7
+30	""		LeftText_13
+31	""		RealEdit_8
+32	""		CheckBox_0
+33	""		CheckBox_1
+34	""		CheckBox_2
+35	""		CheckBox_3
+36	""		Button_3
+37	""		SingleSelListBox_0
+38	""		LeftText_14
+39	""		Button_4
+40	""		Separator_0
+41	""		CheckBox_4
+}

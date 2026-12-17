@@ -1,0 +1,4 @@
+build/
+AddOn/Build/
+__pycache__/
+examples/synthetic/report/

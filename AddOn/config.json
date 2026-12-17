@@ -1,0 +1,13 @@
+{
+    "addOnName": "FacadeOptimizer",
+    "defaultLanguage": "INT",
+    "languages": [
+        "INT"
+    ],
+    "version": "0.1.0",
+    "copyright": {
+        "name": "Archimatika",
+        "year": "%Y"
+    },
+    "description": "Facade Optimizer: розкладка та розкрій панелей вентфасаду"
+}

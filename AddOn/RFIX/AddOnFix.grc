@@ -1,0 +1,8 @@
+﻿'MDID' 32500 "Add-On Identifier" {
+	1 /* Developer ID: замініть на ваш ID з порталу розробників GRAPHISOFT */
+	1 /* Local ID: унікальний номер цього Add-On у межах Developer ID */
+}
+
+'GICN' 10001 "AddOnIcon" {
+	"AddOnIcon"
+}

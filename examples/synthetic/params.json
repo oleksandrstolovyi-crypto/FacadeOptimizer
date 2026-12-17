@@ -1,0 +1,12 @@
+{
+ "skus": ["CAND-002-CDE-OFFICE-1000x3000", "CAND-002-CDE-OFFICE-1000x1000"],
+ "orientations": ["vertical", "horizontal"],
+ "seam_vertical_mm": 8, "seam_horizontal_mm": 8,
+ "kerf_mm": 4, "edge_trim_mm": 0,
+ "min_piece_width_mm": 150, "min_piece_height_mm": 150,
+ "min_offcut_width_mm": 100, "min_offcut_height_mm": 300,
+ "offset_step_mm": 100, "align_to_face_edges": true,
+ "allow_narrow_pieces": false, "allow_non_rect": false,
+ "shared_pool": true, "objective": "min_unused",
+ "max_variants": 3, "time_limit_s": 60, "seed": 1
+}

@@ -1,0 +1,39 @@
+# Хмарна збірка Facade Optimizer: ядро + тести (Linux) і Add-On для Archicad 25 (Windows, toolset v142).
+name: Build
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  core-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build core and run tests
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+          cmake --build build -j2
+          ./build/fo_tests
+
+  addon-ac25:
+    runs-on: windows-2022
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.10'
+      - name: Build Archicad 25 Add-On
+        working-directory: AddOn
+        run: python Tools/BuildAddOn.py --configFile config.json --acVersion 25 --buildConfig Release --package
+      - name: Upload .apx
+        uses: actions/upload-artifact@v4
+        with:
+          name: FacadeOptimizer-AC25-win
+          path: |
+            AddOn/Build/**/*.apx
+            AddOn/Build/Package/**
+          if-no-files-found: error

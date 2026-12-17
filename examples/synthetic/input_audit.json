@@ -1,0 +1,411 @@
+{
+ "tool": "Facade Optimizer fo_ifc.py audit",
+ "generated_at": "2026-12-17T08:48:39",
+ "note": "Аудит лише для читання. Кандидати граней — підказки; зовнішню грань, бік і допустимість підтверджує архітектор.",
+ "file": {
+  "path": "/home/claude/FacadeOptimizer/examples/synthetic/synthetic_building.ifc",
+  "size_bytes": 31214,
+  "modified": "2026-12-17T08:48:39",
+  "sha256": "71a6ca69735500bf25eeae9e680612c05a5f9ef22dfeac5d68799996a44c29e4"
+ },
+ "schema": "IFC4",
+ "header": {
+  "file_name": "/dev/null",
+  "time_stamp": "2026-12-17T08:48:39+02:00",
+  "originating_system": "IfcOpenShell 0.9.0.post1",
+  "description": [
+   "ViewDefinition[DesignTransferView]"
+  ]
+ },
+ "units": {
+  "length_unit_to_m": 0.001,
+  "length_unit": "mm"
+ },
+ "project": "SYNTHETIC — не UACHG",
+ "buildings": [
+  {
+   "building": "SYN-B1",
+   "guid": "2Rf$2ypGH0bvJ9RSHaum9F"
+  }
+ ],
+ "storeys": [
+  {
+   "name": "Поверх 1",
+   "guid": "1x2uegXqb3OeXuozLVHvvn",
+   "elevation_mm": 0.0
+  },
+  {
+   "name": "Поверх 2",
+   "guid": "0KCfDodEn9kPIE67Wpjbi1",
+   "elevation_mm": 3100.0
+  }
+ ],
+ "class_counts": {
+  "IfcOpeningElement": 24,
+  "IfcWall": 8,
+  "IfcBuildingStorey": 2,
+  "IfcBuilding": 1,
+  "IfcSite": 1
+ },
+ "materials": [],
+ "georeference": null,
+ "representation_types": {
+  "SweptSolid": 32
+ },
+ "local_origin_mm": [
+  246000,
+  409000,
+  0.0
+ ],
+ "geometry_failed": [],
+ "face_candidates": [
+  {
+   "face_id": "F001",
+   "orientation": "vertical",
+   "normal": [
+    0.5,
+    -0.866,
+    0.0
+   ],
+   "area_m2": 56.45,
+   "width_mm": 12000.0,
+   "height_mm": 6200.0,
+   "holes": 7,
+   "outward_hint": true,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1",
+    "Поверх 2"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "0$Z1c4Wbr929Ph$HzyVzJe",
+    "0RQTGDWWLEB8OdzE4BO7dz",
+    "0c1LXmcqHE2ugctzCJFYUy",
+    "0eCZ_xc0TFbgmRntAWLPMm",
+    "1DBk37jljBPhXTZ4VIdsYL",
+    "2B8msG3Vn8vxt7wJcTQaT9"
+   ],
+   "origin_world_mm": [
+    250000.0,
+    410000.0,
+    0.0
+   ],
+   "geom_hash": "8b1394c8047ac77c"
+  },
+  {
+   "face_id": "F002",
+   "orientation": "vertical",
+   "normal": [
+    -0.5,
+    0.866,
+    0.0
+   ],
+   "area_m2": 56.45,
+   "width_mm": 12000.0,
+   "height_mm": 6200.0,
+   "holes": 7,
+   "outward_hint": false,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1",
+    "Поверх 2"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "0$Z1c4Wbr929Ph$HzyVzJe",
+    "0RQTGDWWLEB8OdzE4BO7dz"
+   ],
+   "origin_world_mm": [
+    260242.3,
+    416259.81,
+    0.0
+   ],
+   "geom_hash": "2395716e2f814e6e"
+  },
+  {
+   "face_id": "F003",
+   "orientation": "vertical",
+   "normal": [
+    0.5,
+    -0.866,
+    -0.0
+   ],
+   "area_m2": 56.4,
+   "width_mm": 12000.0,
+   "height_mm": 6200.0,
+   "holes": 8,
+   "outward_hint": false,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1",
+    "Поверх 2"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "38z8lf93D5_ACwBu8U_OqC",
+    "3QekC$MWP45PfT4PU2GA6E"
+   ],
+   "origin_world_mm": [
+    246150.0,
+    416668.4,
+    0.0
+   ],
+   "geom_hash": "b5defd85c265848f"
+  },
+  {
+   "face_id": "F004",
+   "orientation": "vertical",
+   "normal": [
+    -0.5,
+    0.866,
+    0.0
+   ],
+   "area_m2": 56.4,
+   "width_mm": 12000.0,
+   "height_mm": 6200.0,
+   "holes": 8,
+   "outward_hint": true,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1",
+    "Поверх 2"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "0c1LXmcqHE2ugctzCJFYUy",
+    "0eCZ_xc0TFbgmRntAWLPMm",
+    "1DBk37jljBPhXTZ4VIdsYL",
+    "2B8msG3Vn8vxt7wJcTQaT9",
+    "38z8lf93D5_ACwBu8U_OqC",
+    "3QekC$MWP45PfT4PU2GA6E"
+   ],
+   "origin_world_mm": [
+    256392.3,
+    422928.2,
+    0.0
+   ],
+   "geom_hash": "679491e2305b9564"
+  },
+  {
+   "face_id": "F005",
+   "orientation": "vertical",
+   "normal": [
+    -0.866,
+    -0.5,
+    -0.0
+   ],
+   "area_m2": 40.6,
+   "width_mm": 8000.0,
+   "height_mm": 6200.0,
+   "holes": 4,
+   "outward_hint": true,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1",
+    "Поверх 2"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "0$Z1c4Wbr929Ph$HzyVzJe",
+    "0RQTGDWWLEB8OdzE4BO7dz",
+    "0eCZ_xc0TFbgmRntAWLPMm",
+    "2B8msG3Vn8vxt7wJcTQaT9",
+    "38z8lf93D5_ACwBu8U_OqC",
+    "3QekC$MWP45PfT4PU2GA6E"
+   ],
+   "origin_world_mm": [
+    246000.0,
+    416928.2,
+    0.0
+   ],
+   "geom_hash": "a05dec455177716d"
+  },
+  {
+   "face_id": "F006",
+   "orientation": "vertical",
+   "normal": [
+    0.866,
+    0.5,
+    -0.0
+   ],
+   "area_m2": 40.6,
+   "width_mm": 8000.0,
+   "height_mm": 6200.0,
+   "holes": 4,
+   "outward_hint": false,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1",
+    "Поверх 2"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "0eCZ_xc0TFbgmRntAWLPMm",
+    "2B8msG3Vn8vxt7wJcTQaT9"
+   ],
+   "origin_world_mm": [
+    250259.81,
+    410150.0,
+    0.0
+   ],
+   "geom_hash": "4d6a01adb5b199b0"
+  },
+  {
+   "face_id": "F007",
+   "orientation": "vertical",
+   "normal": [
+    -0.866,
+    -0.5,
+    0.0
+   ],
+   "area_m2": 40.6,
+   "width_mm": 8000.0,
+   "height_mm": 6200.0,
+   "holes": 4,
+   "outward_hint": false,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1",
+    "Поверх 2"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "0c1LXmcqHE2ugctzCJFYUy",
+    "1DBk37jljBPhXTZ4VIdsYL"
+   ],
+   "origin_world_mm": [
+    256132.5,
+    422778.2,
+    0.0
+   ],
+   "geom_hash": "d5d12dc098e88811"
+  },
+  {
+   "face_id": "F008",
+   "orientation": "vertical",
+   "normal": [
+    0.866,
+    0.5,
+    0.0
+   ],
+   "area_m2": 40.6,
+   "width_mm": 8000.0,
+   "height_mm": 6200.0,
+   "holes": 4,
+   "outward_hint": true,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1",
+    "Поверх 2"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "0$Z1c4Wbr929Ph$HzyVzJe",
+    "0RQTGDWWLEB8OdzE4BO7dz",
+    "0c1LXmcqHE2ugctzCJFYUy",
+    "1DBk37jljBPhXTZ4VIdsYL",
+    "38z8lf93D5_ACwBu8U_OqC",
+    "3QekC$MWP45PfT4PU2GA6E"
+   ],
+   "origin_world_mm": [
+    260392.3,
+    416000.0,
+    0.0
+   ],
+   "geom_hash": "263dc75ac5bee117"
+  },
+  {
+   "face_id": "F009",
+   "orientation": "vertical",
+   "normal": [
+    0.866,
+    0.5,
+    0.0
+   ],
+   "area_m2": 0.66,
+   "width_mm": 300.0,
+   "height_mm": 2200.0,
+   "holes": 0,
+   "outward_hint": false,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "0$Z1c4Wbr929Ph$HzyVzJe"
+   ],
+   "origin_world_mm": [
+    250822.72,
+    410475.0,
+    -0.0
+   ],
+   "geom_hash": "77c47c56a5b9f53b"
+  },
+  {
+   "face_id": "F010",
+   "orientation": "vertical",
+   "normal": [
+    -0.866,
+    -0.5,
+    -0.0
+   ],
+   "area_m2": 0.66,
+   "width_mm": 300.0,
+   "height_mm": 2200.0,
+   "holes": 0,
+   "outward_hint": true,
+   "is_external_hint": true,
+   "storeys": [
+    "Поверх 1"
+   ],
+   "classes": [
+    "IfcWall"
+   ],
+   "materials": [],
+   "source_guids": [
+    "0$Z1c4Wbr929Ph$HzyVzJe"
+   ],
+   "origin_world_mm": [
+    251538.75,
+    411234.81,
+    0.0
+   ],
+   "geom_hash": "74d73a3bec3442df"
+  }
+ ],
+ "summary": {
+  "face_candidates": 10,
+  "outward": 5,
+  "elements_with_geometry": 8,
+  "elements_failed": 0
+ }
+}
